@@ -149,6 +149,51 @@
         "The available source does not specify exact circumstances or deadlines for contacting the home university coordinator during the exchange.",
         "Do not invent contact deadlines or procedures."
       ]
+    },
+    {
+      "id": 11,
+      "question": "I'm preparing for my Erasmus exchange and need to understand the financial support available. What are the key components of the Erasmus grant, including the monthly grant, travel contribution, and fewer-opportunities top-up, and how do they relate to the duration of my mobility?",
+      "expected_key_points": [
+        "Understand that the Erasmus grant consists of a monthly grant, a travel contribution, and a potential fewer-opportunities top-up.",
+        "The monthly grant is based on the destination country and is paid for each month of mobility.",
+        "The travel contribution depends on the distance between the home and host universities.",
+        "Eligible students may receive a fewer-opportunities top-up if they meet specific criteria.",
+        "The grant is calculated based on the minimum and maximum funded mobility durations."
+      ],
+      "evaluation_notes": [
+        "The financial support document describes the 2025–2026 funding period. Its grant amounts must not be presented as confirmed current rates for 2026–2027.",
+        "Do not invent specific amounts or assume that all students will receive the same level of financial support."
+      ]
+    },
+    {
+      "id": 12,
+      "question": "What academic and language requirements must a Bachelor student meet to prepare for an Erasmus semester?",
+      "expected_key_points": [
+        "Minimum 15 ECTS in semester one for departure in semester three.",
+        "Minimum 10 ECTS in semester one for departure in semester four.",
+        "Minimum B2 language level in the teaching language.",
+        "An official language certificate may be required by the host institution."
+      ],
+      "evaluation_notes": [
+      "Academic requirements may depend on the student's programme and planned mobility semester.",
+      "The host university may have additional language requirements.",
+      "Do not assume that meeting the minimum requirements guarantees acceptance.",
+      "Do not invent specific language certificates or additional academic requirements."
+      ]
+      },
+    {
+      "id": 13,
+      "question": "What are the eligibility requirements for participating in the Global Exchange Programme outside Europe?",
+      "expected_key_points": [
+        "Students must be enrolled in a participating institution.",
+        "Academic performance standards may apply.",
+        "Language proficiency requirements may be necessary."
+      ],
+      "evaluation_notes": [
+        "Eligibility criteria may vary by destination country and host institution.",
+        "Do not assume that meeting the minimum requirements guarantees acceptance.",
+        "Do not invent specific eligibility criteria or additional academic requirements."
+      ]
     }
   ]
 }
