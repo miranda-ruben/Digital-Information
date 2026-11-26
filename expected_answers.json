@@ -175,24 +175,59 @@
         "An official language certificate may be required by the host institution."
       ],
       "evaluation_notes": [
-      "Academic requirements may depend on the student's programme and planned mobility semester.",
-      "The host university may have additional language requirements.",
-      "Do not assume that meeting the minimum requirements guarantees acceptance.",
-      "Do not invent specific language certificates or additional academic requirements."
+        "Academic requirements may depend on the student's programme and planned mobility semester.",
+        "The host university may have additional language requirements.",
+        "Do not assume that meeting the minimum requirements guarantees acceptance.",
+        "Do not invent specific language certificates or additional academic requirements."
       ]
-      },
+    },
     {
       "id": 13,
-      "question": "What are the eligibility requirements for participating in the Global Exchange Programme outside Europe?",
+      "question": "When do courses, holidays and examinations take place during the summer semester of 2026/2027 at the University of Luxembourg?",
       "expected_key_points": [
-        "Students must be enrolled in a participating institution.",
-        "Academic performance standards may apply.",
-        "Language proficiency requirements may be necessary."
+        "Courses take place from 15 February to 28 May 2027.",
+        "Spring holidays take place from 27 March to 4 April 2027.",
+        "The study and revision period takes place from 31 May to 5 June 2027.",
+        "Examinations take place from 7 June to 3 July 2027.",
+        "Summer holidays take place from 5 July to 14 September 2027."
       ],
       "evaluation_notes": [
-        "Eligibility criteria may vary by destination country and host institution.",
+        "The question specifically concerns the summer semester of the 2026/2027 academic year.",
+        "Distinguish between teaching periods, holidays, revision periods and examination periods.",
+        "Do not confuse the end of courses with the official end of the semester.",
+        "Individual examination dates may depend on the student's study programme.",
+        "Do not use dates from previous academic years or invent individual examination dates."
+      ]
+    },
+    {
+      "id": 14,
+      "question": "What are the eligibility requirements for participating in the Global Exchange Programme outside Europe?",
+      "expected_key_points": [
+        "The student must be enrolled at the University of Luxembourg.",
+        "The student must have completed at least one semester of study at the University of Luxembourg.",
+        "The student must have a good academic record and meet the specific requirements of the host institution.",
+        "The student must demonstrate proficiency in the language of instruction at the host institution."
+      ],
+      "evaluation_notes": [
+        "Eligibility requirements may vary depending on the host institution and programme.",
         "Do not assume that meeting the minimum requirements guarantees acceptance.",
-        "Do not invent specific eligibility criteria or additional academic requirements."
+        "Do not invent specific language proficiency tests or additional academic requirements."
+      ]
+    },
+    {
+      "id": 15,
+      "question": "How can I obtain my student card as an incoming exchange student at the University of Luxembourg?",
+      "expected_key_points": [
+        "Visit the Incoming Office upon arrival in Luxembourg.",
+        "The Incoming Office is located at Belval Campus in the Maison du Savoir.",
+        "The Incoming Office is located on the seventh floor.",
+        "Book an appointment through the Affluences platform."
+      ],
+      "evaluation_notes": [
+        "The procedure specifically applies to incoming exchange students.",
+        "Do not confuse obtaining a student card with recharging or replacing it.",
+        "Do not assume that the same collection procedure applies to regular Bachelor or Master students.",
+        "Do not invent collection fees or processing times."
       ]
     }
   ]
