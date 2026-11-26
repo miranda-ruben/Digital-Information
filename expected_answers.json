@@ -229,6 +229,72 @@
         "Do not assume that the same collection procedure applies to regular Bachelor or Master students.",
         "Do not invent collection fees or processing times."
       ]
+    },
+    {
+      "id": 16,
+      "question": "What is a Free Mover exchange and how does it work?",
+      "expected_key_points": [
+        "A Free Mover exchange is a type of student exchange programme where the student can choose their host institution without being restricted to a predefined list.",
+        "The student must apply through the University of Luxembourg's Incoming Office.",
+        "The student must meet the eligibility requirements of both the home and host institutions."
+      ],
+      "evaluation_notes": [
+        "Eligibility requirements may vary depending on the host institution and programme.",
+        "Do not assume that meeting the minimum requirements guarantees acceptance.",
+        "Do not invent specific application procedures or additional academic requirements."
+      ]
+    },
+    {
+      "id": 17,
+      "question": "which students are eligible for the mobility grant?",
+      "expected_key_points": [
+        "Students enrolled at the University of Luxembourg and participating in an Erasmus+ mobility programme are eligible for the mobility grant.",
+        "Eligibility may depend on the student's academic record, programme of study, and the specific requirements of the host institution.",
+        "Students must meet any additional criteria set by the University of Luxembourg or the Erasmus+ programme."
+      ],
+      "evaluation_notes": [
+        "The eligibility criteria may vary depending on the specific Erasmus+ programme and host institution.",
+        "Do not invent additional eligibility requirements or procedures not specified in official guidance."
+      ]
+    },
+    {
+      "id": 18,
+      "question": "Can I receive an Erasmus grant if my host university is less than 100 km from Luxembourg?",
+      "expected_key_points": [
+        "Yes, students can receive an Erasmus grant even if their host university is less than 100 km from Luxembourg.",
+        "The distance between the home and host universities does not affect eligibility for the Erasmus grant.",
+        "Students should check with their programme director or academic advisor to confirm their eligibility for the Erasmus grant."
+      ],
+      "evaluation_notes": [
+        "The eligibility for the Erasmus grant may vary depending on the student's programme and the specific requirements of the University of Luxembourg.",
+        "Do not invent additional requirements or procedures not specified in official guidance."
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Can my Certificate of Departure be signed before my last examination?",
+      "expected_key_points": [
+        "The Certificate of Departure can be signed before the last examination if the student has completed all required coursework and assessments.",
+        "The student should check with their programme director or academic advisor to confirm if they are eligible to sign the Certificate of Departure before their last examination.",
+        "The number of ECTS credits completed may affect the eligibility to sign the Certificate of Departure."
+      ],
+      "evaluation_notes": [
+        "The eligibility to sign the Certificate of Departure may vary depending on the student's programme and the specific requirements of the University of Luxembourg.",
+        "Do not invent additional requirements or procedures not specified in official guidance."
+      ]
+    },
+    {
+      "id": 20,
+      "question": "Do Free Mover students have to pay tuition fees at their host university?",
+      "expected_key_points": [
+        "Free Mover students are not required to pay tuition fees at their host university.",
+        "Students should verify the specific policies of their host institution regarding tuition fees.",
+        "Free Mover status may vary depending on the host institution and programme."
+      ],
+      "evaluation_notes": [
+        "The tuition fee policy may vary depending on the host institution and programme.",
+        "Do not invent specific fee requirements or assume that all Free Mover students have the same financial obligations."
+      ]
     }
   ]
 }
