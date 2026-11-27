@@ -158,7 +158,8 @@
         "The monthly grant is based on the destination country and is paid for each month of mobility.",
         "The travel contribution depends on the distance between the home and host universities.",
         "Eligible students may receive a fewer-opportunities top-up if they meet specific criteria.",
-        "The grant is calculated based on the minimum and maximum funded mobility durations."
+        "The grant is calculated based on the minimum and maximum funded mobility durations.",
+        "Clearly state that the financial figures apply to the 2025/2026 academic year and are not confirmed for 2026/2027."
       ],
       "evaluation_notes": [
         "The financial support document describes the 2025–2026 funding period. Its grant amounts must not be presented as confirmed current rates for 2026–2027.",
@@ -203,10 +204,11 @@
       "id": 14,
       "question": "What are the eligibility requirements for participating in the Global Exchange Programme outside Europe?",
       "expected_key_points": [
-        "The student must be enrolled at the University of Luxembourg.",
-        "The student must have completed at least one semester of study at the University of Luxembourg.",
-        "The student must have a good academic record and meet the specific requirements of the host institution.",
-        "The student must demonstrate proficiency in the language of instruction at the host institution."
+        "The student must be a Bachelor or Master student at the University of Luxembourg.",
+        "Bachelor students must have successfully completed at least one semester at the University of Luxembourg at the time of application.",
+        "The student must have a minimum grade of 12/20.",
+        "The student must have good knowledge of the language of instruction at the host institution.",
+        "The student must obtain approval from the Study Programme Director."
       ],
       "evaluation_notes": [
         "Eligibility requirements may vary depending on the host institution and programme.",
@@ -234,66 +236,76 @@
       "id": 16,
       "question": "What is a Free Mover exchange and how does it work?",
       "expected_key_points": [
-        "A Free Mover exchange is a type of student exchange programme where the student can choose their host institution without being restricted to a predefined list.",
-        "The student must apply through the University of Luxembourg's Incoming Office.",
-        "The student must meet the eligibility requirements of both the home and host institutions."
+        "A Free Mover exchange is a semester abroad at a non-partner institution.",
+        "The student independently organises the mobility with support from the Outgoing Mobility Office.",
+        "Outgoing Free Mover mobility was available until the 2025/2026 academic year.",
+        "Outgoing Free Mover applications are no longer processed from the 2026/2027 academic year."
       ],
       "evaluation_notes": [
-        "Eligibility requirements may vary depending on the host institution and programme.",
-        "Do not assume that meeting the minimum requirements guarantees acceptance.",
-        "Do not invent specific application procedures or additional academic requirements."
+        "Distinguish between historical procedures and current mobility options.",
+        "Do not present the discontinued Free Mover option as currently available.",
+        "Do not confuse the Incoming Office with the Outgoing Mobility Office."
       ]
     },
     {
       "id": 17,
       "question": "which students are eligible for the mobility grant?",
       "expected_key_points": [
-        "Students enrolled at the University of Luxembourg and participating in an Erasmus+ mobility programme are eligible for the mobility grant.",
-        "Eligibility may depend on the student's academic record, programme of study, and the specific requirements of the host institution.",
-        "Students must meet any additional criteria set by the University of Luxembourg or the Erasmus+ programme."
+        "Explain that Erasmus+ grants are available to eligible students participating in Erasmus+ mobility.",
+        "Explain that local mobility under 100 km receives no contribution to living costs under the 2025/2026 funding rules.",
+        "Only students receiving a contribution to living costs are eligible for the travel allowance and fewer-opportunities top-up.",
+        "Eligible students receive the Erasmus grant automatically without needing to submit a separate grant application."
       ],
       "evaluation_notes": [
-        "The eligibility criteria may vary depending on the specific Erasmus+ programme and host institution.",
-        "Do not invent additional eligibility requirements or procedures not specified in official guidance."
+        "Distinguish between Erasmus+ grants and other mobility grants.",
+        "Clearly identify the academic year of the financial rules.",
+        "Do not assume that every exchange student receives financial support.",
+        "Do not invent additional eligibility requirements."
       ]
     },
     {
       "id": 18,
       "question": "Can I receive an Erasmus grant if my host university is less than 100 km from Luxembourg?",
       "expected_key_points": [
-        "Yes, students can receive an Erasmus grant even if their host university is less than 100 km from Luxembourg.",
-        "The distance between the home and host universities does not affect eligibility for the Erasmus grant.",
-        "Students should check with their programme director or academic advisor to confirm their eligibility for the Erasmus grant."
+        "Mobility under 100 km from the registered office of the University of Luxembourg is classified as local mobility.",
+        "Local mobility receives 0 EUR in monthly living-cost contributions under the 2025/2026 funding rules.",
+        "Students who do not receive a contribution to living costs are not eligible for the travel allowance or fewer-opportunities top-up.",
+        "Clearly state that the available financial rules apply to the 2025/2026 academic year."
       ],
       "evaluation_notes": [
-        "The eligibility for the Erasmus grant may vary depending on the student's programme and the specific requirements of the University of Luxembourg.",
-        "Do not invent additional requirements or procedures not specified in official guidance."
+        "Do not confuse eligibility to participate in Erasmus with eligibility to receive financial support.",
+        "Do not present the 2025/2026 financial rules as confirmed rules for 2026/2027.",
+        "Do not invent exceptions or additional funding requirements."
       ]
     },
     {
       "id": 19,
       "question": "Can my Certificate of Departure be signed before my last examination?",
       "expected_key_points": [
-        "The Certificate of Departure can be signed before the last examination if the student has completed all required coursework and assessments.",
-        "The student should check with their programme director or academic advisor to confirm if they are eligible to sign the Certificate of Departure before their last examination.",
-        "The number of ECTS credits completed may affect the eligibility to sign the Certificate of Departure."
+        "The Certificate of Departure cannot be signed before the last examination.",
+        "The signature date cannot precede the official end date of the mobility period.",
+        "The certificate must be signed by an authorised representative of the host institution.",
+        "The signed certificate must be uploaded as a PDF through the mobility portal."
       ],
       "evaluation_notes": [
-        "The eligibility to sign the Certificate of Departure may vary depending on the student's programme and the specific requirements of the University of Luxembourg.",
-        "Do not invent additional requirements or procedures not specified in official guidance."
+        "Do not invent exceptions allowing the certificate to be signed before the last examination.",
+        "Do not confuse the Certificate of Departure with the Certificate of Arrival.",
+        "Do not introduce ECTS requirements that are not specified in the official document."
       ]
     },
     {
       "id": 20,
       "question": "Do Free Mover students have to pay tuition fees at their host university?",
       "expected_key_points": [
-        "Free Mover students are not required to pay tuition fees at their host university.",
-        "Students should verify the specific policies of their host institution regarding tuition fees.",
-        "Free Mover status may vary depending on the host institution and programme."
+        "Under the historical Free Mover procedure, students paid registration fees at their host institution.",
+        "Students should check the specific fees and requirements of the host institution.",
+        "Outgoing Free Mover mobility is no longer offered from the 2026/2027 academic year."
       ],
       "evaluation_notes": [
-        "The tuition fee policy may vary depending on the host institution and programme.",
-        "Do not invent specific fee requirements or assume that all Free Mover students have the same financial obligations."
+        "Distinguish between Free Mover and Erasmus+ fee arrangements.",
+        "Do not assume that Free Mover students are exempt from host institution fees.",
+        "Do not invent specific tuition fee amounts.",
+        "Clearly distinguish historical procedures from current mobility options."
       ]
     }
   ]
