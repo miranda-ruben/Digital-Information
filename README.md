@@ -1,6 +1,21 @@
-# UniGuide AI: Milestone 2 & 3
+# UniGuide AI: Milestone 2 & 3 & 4
 https://github.com/miranda-ruben/Digital-Information (Public)
 **Chosen approach:** Gemini API, `gemini-3.5-flash-lite`
+## Milestone 4
+# Five Issues:
+   1. Incorrect source URLs (Q17)
+   2. Poor readability and repetitive links (Q11)
+   3. Missing academic-year warnings (Q11)
+   4. API rate-limit errors (Q16, Q19, Q20)
+   5. Incomplete answers (Q10)
+
+# Three Failure cases:
+   1. Q17: Fabricated source URL
+   2. Q11: Missing academic-year warning
+   3. Q19: API rate-limit error
+
+
+
 ## Milestone 3
 
 ## How to Run UniGuideAI
