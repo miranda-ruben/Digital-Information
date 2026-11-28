@@ -1,68 +1,60 @@
-
 import json
-from os import error
 import time
-from app import client, model, select_sources, VALID_REFUSAL
-from prompt import build_prompt
-
+from app import app, VALID_REFUSAL
 
 with open("expected_answers.json", "r", encoding="utf-8") as file:
     test_cases = json.load(file)["questions"]
 
 results = []
-
-
+test_client = app.test_client()
 
 for i, case in enumerate(test_cases, start=1):
     question = case["question"]
     expected_key_points = case["expected_key_points"]
+
     print(f"Running question {i}/{len(test_cases)}...")
     started_at = time.perf_counter()
 
+    sources = []
+    status_code = None
+
     try:
-        selected = select_sources(question)
-        
-        if not selected:
-            answer = VALID_REFUSAL
+        response = test_client.post(
+            "/ask",
+            json={"question": question}
+        )
+
+        data = response.get_json() or {}
+        status_code = response.status_code
+
+        if status_code == 200:
+            answer = data.get("answer", "")
+            sources = data.get("sources", [])
         else:
-            source_text = "\n\n".join(
-                f"=== SOURCE ===\nURL: {doc['url']}\nLast checked: {doc['checked']}\n\n{doc['text']}"
-                for doc in selected
-            )
-
-            selected_dates = {
-                doc["url"]: doc["checked"]
-                for doc in selected
-            }
-
-
-            response = client.models.generate_content(
-                model=model,
-                contents=build_prompt(
-                    source_text,
-                    question,
-                    selected_dates,
-                    VALID_REFUSAL
-                ),
-            )
-
-            answer = response.text
+            answer = f"ERROR: {data.get('error', 'Unknown error')}"
 
     except Exception as error:
         answer = f"ERROR: {error}"
 
-    latency_ms = round((time.perf_counter() - started_at) * 1000, 2)
+    latency_ms = round(
+        (time.perf_counter() - started_at) * 1000, 2
+    )
 
     results.append({
         "question": question,
         "expected_key_points": expected_key_points,
         "answer": answer,
-        "latency_ms": latency_ms,
+        "sources": sources,
+        "status_code": status_code,
+        "latency_ms": latency_ms
     })
 
     print(answer)
     print(f"Latency: {latency_ms} ms")
     print("-" * 40)
+
+    if i < len(test_cases):
+        time.sleep(5)
 
 with open("experiment_results.json", "w", encoding="utf-8") as file:
     json.dump(results, file, indent=2, ensure_ascii=False)

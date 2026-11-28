@@ -2,6 +2,7 @@
 https://github.com/miranda-ruben/Digital-Information (Public)
 **Chosen approach:** Gemini API, `gemini-3.5-flash-lite`
 ## Milestone 4
+## Before:
 # Five Issues:
    1. Incorrect source URLs (Q17)
    2. Poor readability and repetitive links (Q11)
@@ -10,11 +11,67 @@ https://github.com/miranda-ruben/Digital-Information (Public)
    5. Incomplete answers (Q10)
 
 # Three Failure cases:
-   1. Q17: Fabricated source URL
+   1. Q17: Fabricated source URL 
+   
+   "question": "which students are eligible for the mobility grant?",
+    "expected_key_points": [
+      "Explain that Erasmus+ grants are available to eligible students participating in Erasmus+ mobility.",
+      "Explain that local mobility under 100 km receives no contribution to living costs under the 2025/2026 funding rules.",
+      "Only students receiving a contribution to living costs are eligible for the travel allowance and fewer-opportunities top-up.",
+      "Eligible students receive the Erasmus grant automatically without needing to submit a separate grant application."
+    ],
+    "answer": "Regarding Erasmus+ grants, eligible students receive the grant automatically and do not need to apply, provided they meet the eligibility criteria https://www.uni.lu/en/mobility/outgoing-student-mobility/erasmus/erasmus-before-study-exchange/ (Last checked: 12.11.2026). \n\nThe specific residence clause and conditions state that students completing a mobility period in their country of origin are not eligible for an Erasmus+ grant if they are not temporarily living in another country during the semester preceding the mobility period https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2>**26**). Additionally, the Erasmus+ grant may not be combined with a Mobility Fund grant from the University of Luxembourg for the same mobility period, and students who refuse or cancel an allocated Erasmus+ place will no longer be eligible for an Erasmus+ or Mobility Fund grant during that academic year https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n\nRegarding other mobility grants mentioned in the sources, Bachelor students who go as free movers to an institution outside the Greater Region may be eligible for the University's Fonds de mobilite https://www.uni.lu/en/mobility/outgoing-student-mobility/free-mover/ (Last checked: 14.11.2026). However, please note that free-mover mobilities are no longer offered and requests are not processed from the academic year 2026/27 onward https://www.uni.lu/en/mobility/outgoing-student-mobility/free-mover/ (Last checked: 14.11.2026). \n\nIf you have questions about Erasmus+ or student mobility and need clarification, it is recommended to contact the International Relations Office (BRI), as it is responsible for coordinating Erasmus+ student mobility https://url.com (Last checked: unknown).",
+    "latency_ms": 1539.8
+
+
    2. Q11: Missing academic-year warning
+
+   "question": "I'm preparing for my Erasmus exchange and need to understand the financial support available. What are the key components of the Erasmus grant, including the monthly grant, travel contribution, and fewer-opportunities top-up, and how do they relate to the duration of my mobility?",
+    "expected_key_points": [
+      "Understand that the Erasmus grant consists of a monthly grant, a travel contribution, and a potential fewer-opportunities top-up.",
+      "The monthly grant is based on the destination country and is paid for each month of mobility.",
+      "The travel contribution depends on the distance between the home and host universities.",
+      "Eligible students may receive a fewer-opportunities top-up if they meet specific criteria.",
+      "The grant is calculated based on the minimum and maximum funded mobility durations.",
+      "Clearly state that the financial figures apply to the 2025/2026 academic year and are not confirmed for 2026/2027."
+    ],
+    "answer": "The Erasmus+ grant is composed of a contribution to living costs and a contribution to travel costs, with a fewer-opportunities top-up that may be added in certain cases https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026). Only students receiving a contribution to living costs are eligible for a travel allowance and a fewer-opportunities top-up https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n\nMonthly Grant (Contribution to Living Costs)\nThe monthly grant amount depends on the destination country group:\n- Group 1 (606 EUR per month): Austria, Belgium, Denmark, Finland, France, Germany, Iceland, Ireland, Italy, Liechtenstein, Netherlands, Norway, Sweden, and third countries not associated with the programme such as the United Kingdom and Switzerland https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026). (Note: Student exchanges with Switzerland are generally funded by the Swiss institution under the Swiss-European Mobility Programme, but if they do not provide funding, it will be funded by Erasmus+ subject to an inter-institutional agreement) https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Group 2 (550 EUR per month): Cyprus, Czechia, Estonia, Greece, Latvia, Malta, Portugal, Slovakia, Slovenia, Spain https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Group 3 (550 EUR per month): Bulgaria, Croatia, Hungary, Lithuania, North Macedonia, Poland, Romania, Serbia, Turkey https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Local mobility under 100 km from the University of Luxembourg's registered office (such as Nancy, Metz, Longwy, Trier, Saarbrucken, Birkenfeld, Arlon, Libramont): 0 EUR https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n\nContribution to Travel Costs\nTravel contributions are determined by the distance between the home institution (the registered office of the University of Luxembourg) and the place of activity abroad, calculated using the European Commission's distance calculator:\n- Between 100 and 499 km: 211 EUR https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Between 500 and 1,999 km: 309 EUR https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Between 2,000 and 2,999 km: 395 EUR https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Between 3,000 and 3,999 km: 580 EUR https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Between 4,000 and 7,999 km: 1,188 EUR https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- 8,000 km or more: 1,735 EUR https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\nAdditionally, a maximum of two additional days of travel costs may be allocated (1 day for distances under 1000 km, 2 days for 1000 km or more) https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n\nFewer-Opportunities Top-Up\nThe \"fewer opportunities\" top-up provides 250 EUR per month and is available for students with a physical or mental disability, health problems (chronic or severe illness) incurring additional costs, a child or children taken along for the mobility period, or refugee status https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n\nRelation to the Duration of Mobility\nThe grant relates to mobility duration in the following ways:\n- Maximum duration caps: The grant is awarded for a maximum of 150 days for mobility in a country associated with the programme, and a maximum of 135 days for a country not associated with the programme https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Minimum duration requirement: The effective duration of the mobility must be at least 60 days. If the duration is less than 60 days, the full grant must be refunded https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Online and in-person periods: If the stay includes online activity periods, the grant is only awarded for the time actually spent abroad, which must be supported by proof of presence and confirmed by a certificate of completion from the host university https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n- Recalculation: The final grant amount is recalculated at the end of the mobility period based on the actual start and end dates indicated on the certificate of departure. If the actual duration is shorter than planned, the total scholarship amount is reduced; if it is longer, no additional scholarship is given https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026), https://www.uni.lu/wp-content/uploads/sites/9/2024/10/FAQ-Erasmus-FR_DE_-EN_24-25.pdf (Last checked: 12.11.2026).\n\nRecommendation: Since funding details and administrative processes are managed by the Outgoing Mobility Office (BRI), if you have questions or need clarification regarding your specific mobility funding, it is recommended to contact the BRI at bri.outgoing@uni.lu.",
+    "latency_ms": 5196.52
+
+
    3. Q19: API rate-limit error
 
+    "question": "Can my Certificate of Departure be signed before my last examination?",
+    "expected_key_points": [
+      "The Certificate of Departure cannot be signed before the last examination.",
+      "The signature date cannot precede the official end date of the mobility period.",
+      "The certificate must be signed by an authorised representative of the host institution.",
+      "The signed certificate must be uploaded as a PDF through the mobility portal."
+    ],
+    "answer": "ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 405.319627ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}",
+    "latency_ms": 80.02
 
+# Experiment evaluation (BEFORE)
+   Questions: 20
+   Successful API requests: 17/20 (85%)
+   Rate limit errors: 3
+   Answers rejected by citation validation: Not tested
+   Average response time: 2.09s
+
+## After:
+   1. Prompt instructions are stricter in terms of citation and evaluations
+   2. Added clickable links, better spacing, better readability, numerations
+   3. Explicitly added instructions to identify academic years and more warnings about outdated information
+   4. 5 second delay added between evaluations to reduce exhaustion
+   5. Prompt instructions improved to cover all requirements
+
+# Experiment evaluation (AFTER)
+   Questions: 20
+   Successful API requests: 20/20 (100%)
+   Rate limit errors: 0
+   Answers rejected by citation validation: 2
+   Average response time: 2.62s
+   
 
 ## Milestone 3
 
