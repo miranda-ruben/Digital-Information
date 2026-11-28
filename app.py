@@ -196,7 +196,7 @@ def get_source_dates(answer):
 
 @app.post("/ask")
 def ask():
-    data = request.get_json()
+    data = request.get_json(silent=True) or {}
     question = data.get("question", "").strip()
 
     if not question:
