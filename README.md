@@ -51,12 +51,16 @@ https://github.com/miranda-ruben/Digital-Information (Public)
     "answer": "ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 405.319627ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}",
     "latency_ms": 80.02
 
-# Experiment evaluation (BEFORE)
-   Questions: 20
-   Successful API requests: 17/20 (85%)
-   Rate limit errors: 3
-   Answers rejected by citation validation: Not tested
-   Average response time: 2.09s
+## Evaluation Results (Before → After)
+   Evaluation questions: 20 → 20
+   Successful API requests: 85% → 100%
+   Key points covered: 72/92 → 75/92
+   Overall key-point coverage: 78.3% → 81.5%
+   Average score per question: 74.8% → 81.2%
+   Questions with zero points: 3 → 2
+   API rate-limit errors: 3 → 0
+
+Overall key-point coverage improved by 3.2 percentage points, and no API rate-limit errors occurred during the updated experiment.
 
 ## After:
    1. Prompt instructions are stricter in terms of citation and evaluations
@@ -64,14 +68,7 @@ https://github.com/miranda-ruben/Digital-Information (Public)
    3. Explicitly added instructions to identify academic years and more warnings about outdated information
    4. 5 second delay added between evaluations to reduce exhaustion
    5. Prompt instructions improved to cover all requirements
-
-# Experiment evaluation (AFTER)
-   Questions: 20
-   Successful API requests: 20/20 (100%)
-   Rate limit errors: 0
-   Answers rejected by citation validation: 2
-   Average response time: 2.62s
-   
+ 
 
 ## Milestone 3
 

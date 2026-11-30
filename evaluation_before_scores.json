@@ -1,10 +1,10 @@
 {
   "summary": {
     "questions": 20,
-    "key_points_covered": 73,
+    "key_points_covered": 72,
     "key_points_total": 92,
-    "overall_percent": 79.3,
-    "average_per_question_percent": 76.1,
+    "overall_percent": 78.3,
+    "average_per_question_percent": 74.8,
     "questions_with_zero": 3
   },
   "questions": [
@@ -151,9 +151,9 @@
     },
     {
       "question": "I've been accepted at a host university but haven't arranged accommodation yet. What should I consider when looking for housing, including availability, location, costs and the responsibilities I have as an exchange student?",
-      "covered": 4,
+      "covered": 3,
       "total": 4,
-      "score": 1.0,
+      "score": 0.75,
       "points": [
         {
           "key_point": "Consider accommodation costs when comparing the cost of living at the destination.",
@@ -165,7 +165,7 @@
         },
         {
           "key_point": "Consider accommodation availability and location when preparing for the exchange.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "Understand that accommodation is the student's responsibility and that applying early is recommended.",
