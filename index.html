@@ -34,6 +34,68 @@
     font-size: 13px;
     padding: 20px;
   }
+
+/* Question form */
+form {
+  display: flex;
+  gap: 12px;
+  background: white;
+  padding: 10px;
+  border: 1px solid #dce2e9;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 14px;
+  font-size: 16px;
+  background: transparent;
+}
+
+button {
+  background-color: #0875bd;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #075b94;
+}
+
+
+/* Answer section */
+.answer-section {
+  margin-top: 35px;
+  text-align: left;
+  background: white;
+  border: 1px solid #e0e5eb;
+  border-radius: 10px;
+  padding: 25px;
+  min-height: 130px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+.answer-section h3 {
+  margin-top: 0;
+  color: #0875bd;
+  font-size: 18px;
+}
+
+#answer {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  color: #35445a;
+}
+
 </style>
 
 </head>
@@ -45,15 +107,17 @@
     </p>
 
     <form id="QuestionInput">
-      <input type="text" id="question" name="question" placeholder="Type your question here"
-        style="width: 300px; padding: 10px;" required />
-      <button type="submit" style="padding: 10px 15px; margin-left: 10px;">
-        Send
-      </button>
+      <input type="text" id="question" name="question"
+        placeholder="Ask a question (e.g. Erasmus, enrollment, deadlines...)"
+        required />
+      <button type="submit">Send</button>
     </form>
 
-    <h3>Answer:</h3>
-    <p id="answer" style="white-space: pre-wrap; overflow-wrap: anywhere;"></p>
+    /* Answer card */
+    <section class="answer-section">
+      <h3>Answer</h3>
+      <p id="answer"></p>
+    </section>
 
     <section id="sources" hidden>
       <h3>Official Sources</h3>
@@ -62,7 +126,7 @@
   </main>
 
   <footer>
-    <p>© 2026 UniAiGuide</p>
+    <p>© 2026 UniGuide AI</p>
   </footer>
 
   <script>
