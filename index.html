@@ -1,24 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
+
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UniAiGuide</title>
+
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f8fa;
+    color: #172b4d;
+  }
+
+  main {
+    max-width: 850px;
+    margin: 80px auto;
+    padding: 0 25px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 40px;
+    color: #172b4d;
+    margin-bottom: 10px;
+  }
+
+  footer {
+    text-align: center;
+    color: #8793a3;
+    font-size: 13px;
+    padding: 20px;
+  }
+
+/* Question form */
+form {
+  display: flex;
+  gap: 12px;
+  background: white;
+  padding: 10px;
+  border: 1px solid #dce2e9;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 14px;
+  font-size: 16px;
+  background: transparent;
+}
+
+button {
+  background-color: #0875bd;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #075b94;
+}
+
+
+/* Answer section */
+.answer-section {
+  margin-top: 35px;
+  text-align: left;
+  background: white;
+  border: 1px solid #e0e5eb;
+  border-radius: 10px;
+  padding: 25px;
+  min-height: 130px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+.answer-section h3 {
+  margin-top: 0;
+  color: #0875bd;
+  font-size: 18px;
+}
+
+#answer {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  color: #35445a;
+}
+
+/* Official sources */
+#sources {
+  margin-top: 20px;
+  text-align: left;
+  background: white;
+  border: 1px solid #e0e5eb;
+  border-radius: 10px;
+  padding: 20px 25px;
+}
+
+#sources h3 {
+  color: #172b4d;
+  margin-top: 0;
+}
+
+#sourceList li {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+#sourceList a {
+  color: #0875bd;
+  overflow-wrap: anywhere;
+}
+
+#sourceList div {
+  font-size: 13px;
+  color: #8793a3;
+}
+
+/* Mobile layout */
+@media (max-width: 550px) {
+  main {
+    margin-top: 45px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+</style>
+
 </head>
 <body>
   <main>
-    <h1>UniAiGuide</h1>
+    <h1>UniGuide AI</h1>
+    <p style="color: #65758b;">
+      Your AI assistant for University of Luxembourg questions.
+    </p>
 
     <form id="QuestionInput">
-      <input type="text" id="question" name="question" placeholder="Type your question here"
-        style="width: 300px; padding: 10px;" required />
-      <button type="submit" style="padding: 10px 15px; margin-left: 10px;">
-        Send
-      </button>
+      <input type="text" id="question" name="question"
+        placeholder="Ask a question (e.g. Erasmus, enrollment, deadlines...)"
+        required />
+      <button type="submit">Send</button>
     </form>
 
-    <h3>Answer:</h3>
-    <p id="answer" style="white-space: pre-wrap; overflow-wrap: anywhere;"></p>
+    
+    <section class="answer-section">
+      <h3>Answer</h3>
+      <p id="answer"></p>
+    </section>
 
     <section id="sources" hidden>
       <h3>Official Sources</h3>
@@ -27,7 +175,7 @@
   </main>
 
   <footer>
-    <p>© 2026 UniAiGuide</p>
+    <p>© 2026 UniGuide AI</p>
   </footer>
 
   <script>
@@ -40,8 +188,11 @@
         const answer = document.getElementById('answer');
         const sources = document.getElementById('sources');
         const sourceList = document.getElementById('sourceList');
+        const sendButton = this.querySelector('button');
 
         answer.textContent = 'Thinking...';
+        sendButton.disabled = true;
+        sendButton.textContent = 'Loading...';
         sources.hidden = true;
         sourceList.replaceChildren();
 
@@ -89,8 +240,12 @@
 
         } catch (error) {
           answer.textContent = 'Could not get an answer: ' + error.message;
+        } finally {
+          sendButton.disabled = false;
+          sendButton.textContent = 'Send';
         }
-      });
+        }
+      );
   </script>
 </body>
 </html>

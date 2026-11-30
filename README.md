@@ -9,7 +9,26 @@ https://github.com/miranda-ruben/Digital-Information (Public)
    3. Missing academic-year warnings (Q11)
    4. API rate-limit errors (Q16, Q19, Q20)
    5. Incomplete answers (Q10)
+   
+## Evaluation Results (Before → After)
+   Evaluation questions: 20 → 20
+   Successful API requests: 85% → 100%
+   Key points covered: 72/92 → 75/92
+   Overall key-point coverage: 78.3% → 81.5%
+   Average score per question: 74.8% → 81.2%
+   Questions with zero points: 3 → 2
+   API rate-limit errors: 3 → 0
 
+Overall key-point coverage improved by 3.2 percentage points, and no API rate-limit errors occurred during the updated experiment.
+
+## After:
+   1. Prompt instructions are stricter in terms of citation and evaluations
+   2. Added clickable links, better spacing, better readability, numerations
+   3. Explicitly added instructions to identify academic years and more warnings about outdated information
+   4. 5 second delay added between evaluations to reduce exhaustion
+   5. Prompt instructions improved to cover all requirements
+
+   6. Source links shown in the interface; debug mode turned off; 27 official documents
 # Three Failure cases:
    1. Q17: Fabricated source URL 
    
@@ -20,7 +39,7 @@ https://github.com/miranda-ruben/Digital-Information (Public)
       "Only students receiving a contribution to living costs are eligible for the travel allowance and fewer-opportunities top-up.",
       "Eligible students receive the Erasmus grant automatically without needing to submit a separate grant application."
     ],
-    "answer": "Regarding Erasmus+ grants, eligible students receive the grant automatically and do not need to apply, provided they meet the eligibility criteria https://www.uni.lu/en/mobility/outgoing-student-mobility/erasmus/erasmus-before-study-exchange/ (Last checked: 12.11.2026). \n\nThe specific residence clause and conditions state that students completing a mobility period in their country of origin are not eligible for an Erasmus+ grant if they are not temporarily living in another country during the semester preceding the mobility period https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2>**26**). Additionally, the Erasmus+ grant may not be combined with a Mobility Fund grant from the University of Luxembourg for the same mobility period, and students who refuse or cancel an allocated Erasmus+ place will no longer be eligible for an Erasmus+ or Mobility Fund grant during that academic year https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n\nRegarding other mobility grants mentioned in the sources, Bachelor students who go as free movers to an institution outside the Greater Region may be eligible for the University's Fonds de mobilite https://www.uni.lu/en/mobility/outgoing-student-mobility/free-mover/ (Last checked: 14.11.2026). However, please note that free-mover mobilities are no longer offered and requests are not processed from the academic year 2026/27 onward https://www.uni.lu/en/mobility/outgoing-student-mobility/free-mover/ (Last checked: 14.11.2026). \n\nIf you have questions about Erasmus+ or student mobility and need clarification, it is recommended to contact the International Relations Office (BRI), as it is responsible for coordinating Erasmus+ student mobility https://url.com (Last checked: unknown).",
+    "answer": "Regarding Erasmus+ grants, eligible students receive the grant automatically and do not need to apply, provided they meet the eligibility criteria https://www.uni.lu/en/mobility/outgoing-student-mobility/erasmus/erasmus-before-study-exchange/ (Last checked: 12.11.2026). \n\nThe specific residence clause and conditions state that students completing a mobility period in their country of origin are not eligible for an Erasmus+ grant if they are not temporarily living in another country during the semester preceding the mobility period https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026). Additionally, the Erasmus+ grant may not be combined with a Mobility Fund grant from the University of Luxembourg for the same mobility period, and students who refuse or cancel an allocated Erasmus+ place will no longer be eligible for an Erasmus+ or Mobility Fund grant during that academic year https://www.uni.lu/wp-content/uploads/sites/9/2025/07/08160616/Financement_Financial_-Erasmus_25-26_FR-EN.pdf (Last checked: 12.11.2026).\n\nRegarding other mobility grants mentioned in the sources, Bachelor students who go as free movers to an institution outside the Greater Region may be eligible for the University's Fonds de mobilite https://www.uni.lu/en/mobility/outgoing-student-mobility/free-mover/ (Last checked: 14.11.2026). However, please note that free-mover mobilities are no longer offered and requests are not processed from the academic year 2026/27 onward https://www.uni.lu/en/mobility/outgoing-student-mobility/free-mover/ (Last checked: 14.11.2026). \n\nIf you have questions about Erasmus+ or student mobility and need clarification, it is recommended to contact the International Relations Office (BRI), as it is responsible for coordinating Erasmus+ student mobility https://url.com (Last checked: unknown).",
     "latency_ms": 1539.8
 
 
@@ -51,24 +70,6 @@ https://github.com/miranda-ruben/Digital-Information (Public)
     "answer": "ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 405.319627ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}",
     "latency_ms": 80.02
 
-## Evaluation Results (Before → After)
-   Evaluation questions: 20 → 20
-   Successful API requests: 85% → 100%
-   Key points covered: 72/92 → 75/92
-   Overall key-point coverage: 78.3% → 81.5%
-   Average score per question: 74.8% → 81.2%
-   Questions with zero points: 3 → 2
-   API rate-limit errors: 3 → 0
-
-Overall key-point coverage improved by 3.2 percentage points, and no API rate-limit errors occurred during the updated experiment.
-
-## After:
-   1. Prompt instructions are stricter in terms of citation and evaluations
-   2. Added clickable links, better spacing, better readability, numerations
-   3. Explicitly added instructions to identify academic years and more warnings about outdated information
-   4. 5 second delay added between evaluations to reduce exhaustion
-   5. Prompt instructions improved to cover all requirements
- 
 
 ## Milestone 3
 
@@ -83,15 +84,53 @@ Overall key-point coverage improved by 3.2 percentage points, and no API rate-li
 2. Install the required dependencies:
    `pip install -r requirements.txt`
 
-3. Copy `.env.example` to `.env` and replace `your_api_key_here` with your Gemini API key.
+3. Copy `.env.example` to a new file named exactly `.env` (same folder as `app.py`) and put your own Gemini API key in it (from https://aistudio.google.com). Optional: `GEMINI_MODEL=gemini-3.5-flash-lite`. Never commit `.env`.
 
 4. Start the application:
    `python app.py`
 
 5. Open http://127.0.0.1:5000 in your browser and ask an Erasmus-related question.
 
+## Run the automated tests
+They use a fake Gemini: no API key, no internet, no quota.
+
+    pip install -r requirements-dev.txt
+    python -m pytest
+
+They check that:
+- no matching source gives the refusal, and Gemini is not called;
+- an answer citing a link that is not approved is rejected;
+- Gemini errors (429, 503, others) give a clear message, no internal details;
+- the right pages are selected and every source file has a URL and valid date;
+- only the question and the selected pages are sent to Gemini;
+- debug mode is off and a broken request returns 400;
+- the scoring script counts correctly.
+
+## Run the key-point evaluation
+`expected_answers.json` lists the key points each of the 20 answers must contain.
+
+    python experiment.py                                    # writes experiment_results.json
+    python score_key_points.py experiment_results.json      # scores the key points
+    python score_key_points.py evaluation_before.json experiment_results.json   # before vs after
+
+Gemini judges, for each key point, whether the answer contains it; the script counts the results.
+A refusal or error scores 0. Details are saved in `*_scores.json`. Scores can vary by a point or two between runs.
+
+## Architecture and data flow
+1. The student asks a question in the browser (`index.html`).
+2. `POST /ask` in `app.py` selects the 6 best matching documents from `university_sources/` (27 official uni.lu documents, each with URL, office and last-checked date).
+3. No match: the refusal text is returned and Gemini is not called.
+4. Otherwise `prompt.py` (`build_prompt`) builds the prompt. All instructions live in that file.
+5. The prompt is sent to Gemini (`gemini-3.5-flash-lite`, set by `GEMINI_MODEL`).
+6. `check_source` rejects any answer that cites a link outside the approved sources.
+7. The browser shows the answer with numbered references and the list of official sources with last-checked dates.
+
+**What leaves our system:** only the student's question and the text of the selected official documents, sent to Google's Gemini API. The API key stays in `.env`. The app does not store questions or answers.
+
+**Errors:** 429 → "request limit reached", 503 → "temporarily unavailable", anything else → generic message.
+
 ## Evaluation Across Six Dimensions
-Output quality: Assessed against the expected key points of ten predefined Erasmus questions.
+Output quality: Assessed against the expected key points of twenty predefined Erasmus questions.
 Cost per answer: Calculated using token consumption and Gemini pricing.
 Response time: Measured through experiment runs, including average latency.
 Data requirements and handling: Evaluated based on the official University information supplied to the model and external API usage.
@@ -106,7 +145,7 @@ The revised questions and their expected key points are available in [`expected_
 
 The results of the Gemini answer evaluation, including incomplete answers, unnecessary refusals and identified limitations, are documented in [`gemini_answer_analysis.md`](gemini_answer_analysis.md).
 
-The same ten questions will be used for future testing to evaluate improvements in answer accuracy and completeness.
+The same twenty questions are used for every test run to evaluate improvements in answer accuracy and completeness.
 
 ## Updated Cost Estimate
 New model: Gemini-3.5-flash-lite
@@ -126,9 +165,11 @@ Estimated usage: 100 actions per day × 30 days = 3,000 actions per month
 
 Estimated monthly API cost: $23.40
 
+Hosting: <where the app runs and its monthly cost>
+
 Target users: University of Luxembourg students
 
-Potential customer: University administration. The proposed business model is to offer the service to the university rather than charge students individually.
+Potential customer: University administration. The proposed business model is to offer the service to the university rather than charge students individually. Price: <price for the international office>
 
 Conclusion: This new Gemini model is cheaper, potentially faster and more adequate for the idea of UniGuideAI.
 
@@ -137,16 +178,19 @@ The current prototype provides:
 •	A web interface where students can ask administrative questions.
 •	Integration with the Google Gemini API through a Python Flask backend.
 •	Automatic loading of official university documents from .md files.
-•	Answers with citations to approved university sources and their last-checked dates.
+•	Answers with citations to approved university sources and their last-checked dates, shown as a source list.
 •	Refusal handling when information is unavailable.
 •	Error handling for API rate limits and temporary service failures.
+•	Automated tests and automatic key-point scoring.
 
 Unlike general-purpose chatbots, UniGuideAI focuses on University of Luxembourg administrative procedures by selecting relevant official university documents and providing answers with source citations.
 
-## Three Known Limitations
+## Known Limitations
 1. Limited retrieval precision: The application selects relevant documents using keyword matching but does not retrieve individual passages.
 2. No independent deadline validation: Deadlines mentioned in generated answers are not automatically verified against the source documents.
 3. No factual citation verification: The application checks that citation URLs are approved, but does not verify that every generated statement is supported by the cited source.
+4. Free-tier rate limits (about 15 requests per minute) can block evaluation runs.
+5. Key-point scoring uses an AI judge, so scores are approximate.
 
 Demo video: https://youtu.be/XVTN6Es4FE8
 
@@ -240,6 +284,3 @@ At 100 actions per day for 30 days, the model-only estimate is
 | 11 | Record the three-minute demo, list known limitations, and prepare M3 summary | All three; Rayan coordinates | 15 Nov |
 
 | 12 | Submit the working MVP, repository link, video, and one-page summary | Team lead | 16 Nov |
-
-
-
