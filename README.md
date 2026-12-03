@@ -234,7 +234,7 @@ The main limitations are:
 
 What would make us switch, is an API that doesn't have such a low response quota but at the same time be free, that seems like the biggest issues for us as of right now. 
 ## 4. Architecture Sketch
-(Picture of the drawing that was made)
+(Found in UniAiGuide - M2.pdf)
 
 ## 5. First cost estimate
 
