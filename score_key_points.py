@@ -1,5 +1,3 @@
-"""Score answers against the expected key points (M4 evaluation)."""
-
 import json
 import os
 import sys

@@ -107,6 +107,11 @@ The results of the initial and improved versions were compared. Key-point covera
 
 Overall key-point coverage improved by 3.2 percentage points. No API rate-limit errors occurred during the updated experiment.
 
+## Evaluation Results (Baseline vs App)
+   Evaluation questions: 20 vs 20
+   Key points covered: 45/92 vs 66/92
+   Overall key-point coverage: 48.9% vs 71.7%
+   Questions with zero points: 5 vs 3
 ### Three Failure Cases
 
 1. Q17: Fabricated source URL.

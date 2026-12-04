@@ -1,103 +1,103 @@
 {
   "summary": {
     "questions": 20,
-    "key_points_covered": 64,
+    "key_points_covered": 59,
     "key_points_total": 92,
-    "overall_percent": 69.6,
-    "average_per_question_percent": 72.3,
-    "questions_with_zero": 3
+    "overall_percent": 64.1,
+    "average_per_question_percent": 65.8,
+    "questions_with_zero": 4
   },
   "questions": [
     {
       "question": "I'm a University of Luxembourg student who has been nominated for an Erasmus exchange next semester. What administrative steps should I complete before departure, and what should I check regarding my Learning Agreement, language requirements, accommodation and travel documents?",
-      "covered": 0,
-      "total": 6,
-      "score": 0.0,
-      "points": [
-        {
-          "key_point": "Wait for the Outgoing Mobility Office email before starting the host university application.",
-          "found": false
-        },
-        {
-          "key_point": "Respect the host university application deadlines.",
-          "found": false
-        },
-        {
-          "key_point": "Complete a Learning Agreement of at least 30 ECTS and obtain the required signatures.",
-          "found": false
-        },
-        {
-          "key_point": "Complete the OLS language evaluation if the teaching language is not the student's mother tongue.",
-          "found": false
-        },
-        {
-          "key_point": "Complete the required enrolment steps and upload the signed mobility contract through the mobility portal.",
-          "found": false
-        },
-        {
-          "key_point": "Arrange accommodation and check health insurance, passport validity and visa requirements.",
-          "found": false
-        }
-      ],
-      "note": "refusal/error - scored 0"
-    },
-    {
-      "question": "I'm preparing for my Erasmus exchange and need to organise my paperwork. Which documents and administrative forms do I need to complete, who needs to sign them, and what must I upload through the University's mobility portal?",
-      "covered": 0,
-      "total": 4,
-      "score": 0.0,
-      "points": [
-        {
-          "key_point": "Prepare a Learning Agreement (LA or OLA) covering at least 30 ECTS.",
-          "found": false
-        },
-        {
-          "key_point": "Obtain the required signatures from the student, programme director and host institution.",
-          "found": false
-        },
-        {
-          "key_point": "Upload the signed mobility contract through the mobility portal.",
-          "found": false
-        },
-        {
-          "key_point": "Complete the OLS language evaluation if the teaching language is not the student's mother tongue.",
-          "found": false
-        }
-      ],
-      "note": "refusal/error - scored 0"
-    },
-    {
-      "question": "I'm choosing courses at my host university and want to make sure they will count towards my degree at the University of Luxembourg. What needs to be agreed upon in my Learning Agreement, what happens if I change courses during my exchange, and how are the credits recognised when I return?",
       "covered": 6,
       "total": 6,
       "score": 1.0,
       "points": [
         {
-          "key_point": "Agree on the courses and their recognition through the Learning Agreement.",
+          "key_point": "Wait for the Outgoing Mobility Office email before starting the host university application.",
           "found": true
         },
         {
-          "key_point": "Use the Learning Agreement to record the courses and ECTS.",
+          "key_point": "Respect the host university application deadlines.",
           "found": true
         },
         {
-          "key_point": "If courses change during mobility, update the Learning Agreement using Table A2.",
+          "key_point": "Complete a Learning Agreement of at least 30 ECTS and obtain the required signatures.",
           "found": true
         },
         {
-          "key_point": "Provide reasons for exceptional course changes.",
+          "key_point": "Complete the OLS language evaluation if the teaching language is not the student's mother tongue.",
           "found": true
         },
         {
-          "key_point": "Obtain the required signatures from the student, host institution and sending institution.",
+          "key_point": "Complete the required enrolment steps and upload the signed mobility contract through the mobility portal.",
           "found": true
         },
         {
-          "key_point": "Credits agreed in the Learning Agreement and confirmed by the Transcript of Records are automatically recognised according to the form.",
+          "key_point": "Arrange accommodation and check health insurance, passport validity and visa requirements.",
           "found": true
         }
       ],
       "note": ""
+    },
+    {
+      "question": "I'm preparing for my Erasmus exchange and need to organise my paperwork. Which documents and administrative forms do I need to complete, who needs to sign them, and what must I upload through the University's mobility portal?",
+      "covered": 3,
+      "total": 4,
+      "score": 0.75,
+      "points": [
+        {
+          "key_point": "Prepare a Learning Agreement (LA or OLA) covering at least 30 ECTS.",
+          "found": true
+        },
+        {
+          "key_point": "Obtain the required signatures from the student, programme director and host institution.",
+          "found": true
+        },
+        {
+          "key_point": "Upload the signed mobility contract through the mobility portal.",
+          "found": true
+        },
+        {
+          "key_point": "Complete the OLS language evaluation if the teaching language is not the student's mother tongue.",
+          "found": false
+        }
+      ],
+      "note": ""
+    },
+    {
+      "question": "I'm choosing courses at my host university and want to make sure they will count towards my degree at the University of Luxembourg. What needs to be agreed upon in my Learning Agreement, what happens if I change courses during my exchange, and how are the credits recognised when I return?",
+      "covered": 0,
+      "total": 6,
+      "score": 0.0,
+      "points": [
+        {
+          "key_point": "Agree on the courses and their recognition through the Learning Agreement.",
+          "found": false
+        },
+        {
+          "key_point": "Use the Learning Agreement to record the courses and ECTS.",
+          "found": false
+        },
+        {
+          "key_point": "If courses change during mobility, update the Learning Agreement using Table A2.",
+          "found": false
+        },
+        {
+          "key_point": "Provide reasons for exceptional course changes.",
+          "found": false
+        },
+        {
+          "key_point": "Obtain the required signatures from the student, host institution and sending institution.",
+          "found": false
+        },
+        {
+          "key_point": "Credits agreed in the Learning Agreement and confirmed by the Transcript of Records are automatically recognised according to the form.",
+          "found": false
+        }
+      ],
+      "note": "refusal/error - scored 0"
     },
     {
       "question": "I've completed my Erasmus nomination and submitted my application to the host university, but I still haven't received an acceptance letter. What does the University of Luxembourg's official guidance say I should do, and who should I contact if the procedure isn't specified?",
@@ -176,44 +176,44 @@
     },
     {
       "question": "I'm planning an Erasmus exchange and want to build a realistic budget. How should I estimate my living expenses based on the destination's cost of living, calculate the financial support I may receive through the monthly Erasmus grant, travel contribution and fewer-opportunities top-up, and account for the minimum and maximum funded mobility durations and the timing of grant payments? Also, what potential expenses are not covered by the University's financial guidance?",
-      "covered": 0,
+      "covered": 8,
       "total": 8,
-      "score": 0.0,
+      "score": 1.0,
       "points": [
         {
           "key_point": "Estimate living expenses such as accommodation, food and leisure.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Consider differences in the cost of living between destinations.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Check the Erasmus monthly grant applicable to the destination.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Consider the travel contribution, which depends on the distance band.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Check whether eligible students can receive the fewer-opportunities top-up.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Account for the minimum and maximum funded mobility durations.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Plan for upfront expenses because 70% of the grant is paid at the beginning and the remaining amount is recalculated after mobility.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Clearly identify expenses for which the available financial guidance provides no specific information, rather than inventing costs or assuming the grant covers everything.",
-          "found": false
+          "found": true
         }
       ],
-      "note": "refusal/error - scored 0"
+      "note": ""
     },
     {
       "question": "I've found conflicting or unclear instructions on an official University of Luxembourg webpage about my Erasmus mobility. Which University office is responsible for coordinating student mobility, and whom should I approach for clarification?",
@@ -238,9 +238,9 @@
     },
     {
       "question": "I'm preparing a timeline for my upcoming Erasmus semester. Which important deadlines and administrative milestones should I track before departure, after arriving at the host university, at the end of my exchange and after returning to Luxembourg?",
-      "covered": 5,
+      "covered": 0,
       "total": 7,
-      "score": 0.714,
+      "score": 0.0,
       "points": [
         {
           "key_point": "Regularly check the university student email account for mobility instructions.",
@@ -252,32 +252,32 @@
         },
         {
           "key_point": "After arrival, obtain the signed and stamped Certificate of Arrival and upload it to the mobility portal.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "Update the Learning Agreement within the first month after arrival if courses or ECTS change.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "At the end of the exchange, obtain and upload the Certificate of End of Stay and the required Learning Agreement documents.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "Complete the online mobility report.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "After returning, provide the required Transcript of Records to the academic contact.",
-          "found": true
+          "found": false
         }
       ],
-      "note": ""
+      "note": "refusal/error - scored 0"
     },
     {
       "question": "I'm already studying at my host university and have encountered academic issues, including changes to my selected courses. When should I get in touch with my home university's programme director or faculty mobility coordinator, particularly regarding course changes and credit recognition?",
-      "covered": 2,
+      "covered": 1,
       "total": 3,
-      "score": 0.667,
+      "score": 0.333,
       "points": [
         {
           "key_point": "Recognise that the programme director is responsible for recognising ECTS earned abroad.",
@@ -289,43 +289,43 @@
         },
         {
           "key_point": "Recommend contacting the programme director or relevant faculty mobility contact about academic recognition or agreed courses, while identifying this as a recommendation.",
-          "found": true
+          "found": false
         }
       ],
       "note": ""
     },
     {
       "question": "I'm preparing for my Erasmus exchange and need to understand the financial support available. What are the key components of the Erasmus grant, including the monthly grant, travel contribution, and fewer-opportunities top-up, and how do they relate to the duration of my mobility?",
-      "covered": 5,
+      "covered": 0,
       "total": 6,
-      "score": 0.833,
+      "score": 0.0,
       "points": [
         {
           "key_point": "Understand that the Erasmus grant consists of a monthly grant, a travel contribution, and a potential fewer-opportunities top-up.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "The monthly grant is based on the destination country and is paid for each month of mobility.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "The travel contribution depends on the distance between the home and host universities.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "Eligible students may receive a fewer-opportunities top-up if they meet specific criteria.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "The grant is calculated based on the minimum and maximum funded mobility durations.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "Clearly state that the financial figures apply to the 2025/2026 academic year and are not confirmed for 2026/2027.",
           "found": false
         }
       ],
-      "note": ""
+      "note": "refusal/error - scored 0"
     },
     {
       "question": "What academic and language requirements must a Bachelor student meet to prepare for an Erasmus semester?",
@@ -437,28 +437,28 @@
     },
     {
       "question": "What is a Free Mover exchange and how does it work?",
-      "covered": 4,
+      "covered": 0,
       "total": 4,
-      "score": 1.0,
+      "score": 0.0,
       "points": [
         {
           "key_point": "A Free Mover exchange is a semester abroad at a non-partner institution.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "The student independently organises the mobility with support from the Outgoing Mobility Office.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "Outgoing Free Mover mobility was available until the 2025/2026 academic year.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "Outgoing Free Mover applications are no longer processed from the 2026/2027 academic year.",
-          "found": true
+          "found": false
         }
       ],
-      "note": ""
+      "note": "refusal/error - scored 0"
     },
     {
       "question": "which students are eligible for the mobility grant?",
@@ -512,9 +512,9 @@
     },
     {
       "question": "Can my Certificate of Departure be signed before my last examination?",
-      "covered": 3,
+      "covered": 1,
       "total": 4,
-      "score": 0.75,
+      "score": 0.25,
       "points": [
         {
           "key_point": "The Certificate of Departure cannot be signed before the last examination.",
@@ -522,11 +522,11 @@
         },
         {
           "key_point": "The signature date cannot precede the official end date of the mobility period.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "The certificate must be signed by an authorised representative of the host institution.",
-          "found": true
+          "found": false
         },
         {
           "key_point": "The signed certificate must be uploaded as a PDF through the mobility portal.",
@@ -537,9 +537,9 @@
     },
     {
       "question": "Do Free Mover students have to pay tuition fees at their host university?",
-      "covered": 1,
+      "covered": 2,
       "total": 3,
-      "score": 0.333,
+      "score": 0.667,
       "points": [
         {
           "key_point": "Under the historical Free Mover procedure, students paid registration fees at their host institution.",
@@ -547,7 +547,7 @@
         },
         {
           "key_point": "Students should check the specific fees and requirements of the host institution.",
-          "found": false
+          "found": true
         },
         {
           "key_point": "Outgoing Free Mover mobility is no longer offered from the 2026/2027 academic year.",

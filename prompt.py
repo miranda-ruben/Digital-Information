@@ -69,6 +69,8 @@ def build_prompt(source_text, question, selected_dates, valid_refusal):
     Cite every factual claim using the exact URL of the official source
     that supports it. Place the citation immediately after the relevant
     information.
+    
+    Only use URLs listed in the approved source list below.
 
     Copy source URLs exactly as they appear in the supplied sources.
     Never invent, modify, shorten or reconstruct URLs.

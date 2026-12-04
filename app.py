@@ -1,6 +1,7 @@
 import math
 import os
 import re
+import time
 from pathlib import Path
 from dotenv import load_dotenv
 from flask import Flask, jsonify, request, send_from_directory
@@ -158,6 +159,19 @@ if not api_key:
 client = genai.Client(api_key=api_key)
 model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
+def generate_with_retry(prompt, attempts=3):
+    for attempt in range(attempts):
+        try:
+            return client.models.generate_content(
+                model=model,
+                contents=prompt
+            )
+
+        except ServerError as e:
+            if e.code != 503 or attempt == attempts - 1:
+                raise
+
+            time.sleep(5 * (attempt + 1))
 
 def check_source(answer):
     if not isinstance(answer, str) or not answer.strip():
@@ -216,17 +230,15 @@ def ask():
     selected_dates = {d["url"]: d["checked"] for d in selected}
 
     try:
-        response = client.models.generate_content(
-            model=model,
-            contents=build_prompt(
+        response = generate_with_retry(
+            build_prompt(
                 source_text,
                 question,
                 selected_dates,
                 VALID_REFUSAL
             )
-        )   
+        )
 
-    
     except ClientError as e:
         if e.code == 429:
             return jsonify({
@@ -250,16 +262,26 @@ def ask():
             "error": "Something went wrong. Please try again later."
         }), 500
 
+    usage = getattr(response, "usage_metadata", None)
+
+    if usage:
+        print("----- Token Usage -----")
+        print("Input tokens:", usage.prompt_token_count)
+        print("Output tokens:", usage.candidates_token_count)
+        print("Thinking tokens:", getattr(usage, "thoughts_token_count", 0))
+        print("Total tokens:", usage.total_token_count)
+        print("-----------------------")
+
     if not check_source(response.text or ""):
         return jsonify({
             "answer": "I couldn't verify this answer using the approved university sources."
         })
 
-   
     return jsonify({
         "answer": response.text,
         "sources": get_source_dates(response.text or "")
     })
+
 
 if __name__ == "__main__":
     app.run()
